@@ -1,1 +1,1 @@
-Welcome to the project-react-3-bluel00 wiki!
+[기획서](https://github.com/CodeSoom/project-react-3-bluel00.wiki.git)
