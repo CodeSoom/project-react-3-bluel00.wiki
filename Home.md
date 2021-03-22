@@ -1,1 +1,1 @@
-[기획서](https://github.com/CodeSoom/project-react-3-bluel00.wiki.git)
+[기획서](https://github.com/CodeSoom/project-react-3-bluel00/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
